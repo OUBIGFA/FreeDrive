@@ -1,33 +1,51 @@
-# Logs
-logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
+# Dependencies and generated output
+node_modules/
+dist/
+dist-ssr/
+target/
+coverage/
+__pycache__/
+.pytest_cache/
+**/output/
+/src-tauri/gen/
+/src-tauri/binaries/
+/src-tauri/res/bin/
 
-node_modules
-dist
-dist-ssr
+# Local downloads, upstream reference material and tools
+.local/
+/docs/
+.pnpm-store/
+.venv/
+
+# Credentials, local databases and diagnostics
+.env
+.env.*
 *.local
+*.log
+*.sqlite
+*.sqlite3
+*.db
+/logs/
+/tauri_netmount.key
+/tauri_freedrive.key
 
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
+# Editor and agent runtime state; AGENTS.md is a public project contract
+.vscode/
+.idea/
+.agents/
+.claude/
+.codex/
 .DS_Store
+Thumbs.db
 *.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
-/src-tauri/gen
+*.swp
+*.swo
 
-src-tauri/res/bin
-mark.md
-changelog.md
-tauri_netmount.key
+# Legacy build scratch files
+/mark.md
+/changelog.md
+/.tmp_openlist_src/
+/nul
 
-.tmp_openlist_src
-nul
+# Keep this as the final active rule, after every negation
+**/_temp/

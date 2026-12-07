@@ -1,11 +1,8 @@
 {
-  "name": "netmount-gui",
+  "name": "freedrive",
   "private": true,
   "version": "1.2.8",
   "type": "module",
-  "config": {
-    "registry": "https://registry.npmmirror.com/"
-  },
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
@@ -19,7 +16,9 @@
     "tauri-build": "tauri build",
     "test": "vitest",
     "test:run": "vitest run",
-    "test:coverage": "vitest run --coverage"
+    "test:coverage": "vitest run --coverage",
+    "check:repo": "python scripts/check_repository.py",
+    "test:repo": "python -m unittest discover -s tests -p test_repository.py"
   },
   "dependencies": {
     "@arco-design/web-react": "^2.63.3",
@@ -61,5 +60,10 @@
     "typescript": "^5.5.4",
     "vite": "^5.4.2",
     "vitest": "^2.1.9"
+  },
+  "packageManager": "pnpm@9.15.9",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/OUBIGFA/FreeDrive.git"
   }
 }

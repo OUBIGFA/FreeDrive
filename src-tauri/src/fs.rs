@@ -60,7 +60,7 @@ fn fix_openlist_config_paths(config_path: &Path, data_dir: &Path) -> anyhow::Res
 
                     // 尝试从路径中提取相对部分
                     // 支持两种格式：
-                    //   - 普通模式: C:/Users/username/.netmount/openlist/xxx
+                    //   - 普通模式: <用户目录>/.netmount/openlist/xxx
                     //   - 便携式模式: E:/NetMount/data/openlist/xxx
                     let relative_path = if normalized.contains("/.netmount/openlist/") {
                         normalized

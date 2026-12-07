@@ -1,0 +1,186 @@
+{
+  "recordedAt": "2026-12-07",
+  "scope": "source repository initialization, not application release approval",
+  "components": [
+    {
+      "name": "NetMount",
+      "purpose": "Complete source and test migration baseline",
+      "consumer": [
+        "src/",
+        "src-tauri/"
+      ],
+      "sourceUrl": "https://github.com/VirtualHotBar/NetMount",
+      "versionOrRevision": "e3c78455ced4d773495eea104766a7e83814ec50",
+      "version": "1.2.8",
+      "spdxLicenseId": "AGPL-3.0-only",
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "copyrightAndAttribution": "VirtualHotBar and NetMount contributors",
+      "relationship": "derived source, original history retained",
+      "patches": "Repository hygiene, source records and FreeDrive project documentation; see git diff from baseline",
+      "sourceAvailability": "The full retained Git history is available in this repository",
+      "verification": "git merge-base --is-ancestor e3c78455ced4d773495eea104766a7e83814ec50 HEAD"
+    },
+    {
+      "name": "CPUI",
+      "purpose": "Selected native Rust desktop UI route; not integrated yet",
+      "consumer": [],
+      "sourceUrl": "https://github.com/DEEIX-AI/cpui",
+      "downloadUrl": "https://github.com/DEEIX-AI/cpui/releases/tag/v0.1.4",
+      "version": "0.1.4",
+      "versionOrRevision": "ab9f1504a087748611b6c0405467c4d383aa3cce",
+      "spdxLicenseId": "Apache-2.0",
+      "licenseFiles": [
+        "third_party/licenses/CPUI-Apache-2.0.txt",
+        "third_party/licenses/CPUI-NOTICE.txt",
+        "third_party/licenses/CPUI-TRADEMARKS.md"
+      ],
+      "copyrightAndAttribution": "Copyright 2026 Chenyme and DEEIX AI; renderer derived from Winc; retain NOTICE",
+      "relationship": "planned dependency",
+      "patches": [],
+      "verification": "Pin exact dependency and regenerate the lockfile when integration begins"
+    },
+    {
+      "name": "HarmonyOS Sans",
+      "purpose": "Unmodified fonts in the inherited UI",
+      "consumer": [
+        "src/index.css"
+      ],
+      "sourceUrl": "https://github.com/openharmony/global_system_resources",
+      "licenseSourceUrl": "https://github.com/openharmony/global_system_resources/blob/c97a915509a875bd29b820e6edcc8a67f9556ddb/LICENSE_Fonts",
+      "versionOrRevision": "e3c78455ced4d773495eea104766a7e83814ec50",
+      "spdxLicenseId": "LicenseRef-HarmonyOS-Sans",
+      "licenseFiles": [
+        "third_party/licenses/HarmonyOS-Sans.txt"
+      ],
+      "copyrightAndAttribution": "Copyright 2021 Huawei Device Co., Ltd.; retain license and prominent usage notice; no font modification or standalone redistribution",
+      "relationship": "bundled upstream source asset",
+      "patches": [],
+      "verification": "Exact assets in assets.json; release UI notice remains pending"
+    },
+    {
+      "name": "Rclone",
+      "purpose": "Inherited storage and mount sidecar",
+      "consumer": [
+        "src-tauri/build.rs",
+        "src/utils/rclone/"
+      ],
+      "sourceUrl": "https://github.com/rclone/rclone",
+      "downloadUrl": "https://downloads.rclone.org/v1.76.0/",
+      "versionOrRevision": "v1.76.0",
+      "spdxLicenseId": "MIT",
+      "licenseFiles": [
+        "third_party/licenses/Rclone-MIT.txt"
+      ],
+      "relationship": "external executable, not downloaded or redistributed in this initialization",
+      "patches": [],
+      "verification": "src-tauri/sidecar-integrity.json contains inherited per-target archive and executable SHA-256 values"
+    },
+    {
+      "name": "OpenList",
+      "purpose": "Inherited storage service sidecar",
+      "consumer": [
+        "src-tauri/build.rs",
+        "src/utils/openlist/"
+      ],
+      "sourceUrl": "https://github.com/OpenListTeam/OpenList",
+      "downloadUrl": "https://github.com/OpenListTeam/OpenList/releases/tag/v4.1.10",
+      "versionOrRevision": "v4.1.10",
+      "spdxLicenseId": "AGPL-3.0-only",
+      "licenseFiles": [
+        "third_party/licenses/OpenList-AGPL-3.0.txt"
+      ],
+      "relationship": "external executable, not downloaded or redistributed in this initialization",
+      "patches": [],
+      "verification": "src-tauri/sidecar-integrity.json contains inherited per-target archive and executable SHA-256 values"
+    },
+    {
+      "name": "WinFsp",
+      "purpose": "Inherited Windows mount prerequisite",
+      "consumer": [
+        "src-tauri/build.rs"
+      ],
+      "sourceUrl": "https://github.com/winfsp/winfsp",
+      "downloadUrl": "https://github.com/winfsp/winfsp/releases/download/v2.1/winfsp-2.1.25156.msi",
+      "versionOrRevision": "v2.1 / 2.1.25156",
+      "spdxLicenseId": "GPL-3.0-only",
+      "licenseFiles": [
+        "third_party/licenses/WinFsp-License.txt"
+      ],
+      "relationship": "external installer, not downloaded or redistributed in this initialization",
+      "patches": [],
+      "verification": "Review the additional exception in License.txt and actual distribution terms before including the installer"
+    },
+    {
+      "name": "OpenList logo",
+      "purpose": "Inherited framework selection icon",
+      "consumer": [
+        "public/img/framework/openlist.svg"
+      ],
+      "sourceUrl": "https://github.com/VirtualHotBar/NetMount/blob/e3c78455ced4d773495eea104766a7e83814ec50/public/img/framework/openlist.svg",
+      "versionOrRevision": "e3c78455ced4d773495eea104766a7e83814ec50",
+      "spdxLicenseId": "AGPL-3.0-only",
+      "licenseFiles": [
+        "third_party/licenses/OpenList-AGPL-3.0.txt"
+      ],
+      "patches": [
+        "Losslessly decompressed upstream Brotli bytes into UTF-8 SVG; XML parsed successfully"
+      ],
+      "upstreamBytes": 856,
+      "upstreamSha256": "5bb10a7d7eb08e45ba1a85c99af4cd43203c142931df4ac24bbc10423efac4bd"
+    }
+  ],
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 34523,
+      "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+    },
+    {
+      "path": "third_party/licenses/CPUI-Apache-2.0.txt",
+      "bytes": 11351,
+      "sha256": "89a9cb2b03db7fb17592bda4d249f2cde0871ea26fb097986880c8012ba79a78"
+    },
+    {
+      "path": "third_party/licenses/CPUI-NOTICE.txt",
+      "bytes": 518,
+      "sha256": "41bfbf2e6d557a3b3a94e7350d4ab2a0b98d3b3e91809988f0e6b6cea8dbbcf8"
+    },
+    {
+      "path": "third_party/licenses/CPUI-TRADEMARKS.md",
+      "bytes": 540,
+      "sha256": "b1b6d0974a0cf2981760ae18faec45b1e420a6922c3ca5b94a7ba420bc01e507"
+    },
+    {
+      "path": "third_party/licenses/HarmonyOS-Sans.txt",
+      "bytes": 3317,
+      "sha256": "16dec5061d77a322351a226d201edc8aa9edd058697c6c3def0b20388e09bbd5"
+    },
+    {
+      "path": "third_party/licenses/OpenList-AGPL-3.0.txt",
+      "bytes": 34523,
+      "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+    },
+    {
+      "path": "third_party/licenses/Rclone-MIT.txt",
+      "bytes": 1094,
+      "sha256": "9266eae9c6a441de0f6847f19ac8f09b280d55612b079eca03b3d49b822c1a71"
+    },
+    {
+      "path": "third_party/licenses/WinFsp-License.txt",
+      "bytes": 36658,
+      "sha256": "68ae2fa9d8e6110ebdc9a236beecf118e279f8a26530daf09c9e682c231f7879"
+    },
+    {
+      "path": "src-tauri/sidecar-integrity.json",
+      "bytes": 2870,
+      "sha256": "1d3092f994eeaaa8b862f0e6aa77206d696e743cea9f1c6a6d5d68e8eb9bf76c"
+    },
+    {
+      "path": "public/img/framework/openlist.svg",
+      "bytes": 1759,
+      "sha256": "fe09f04c24101c9b4b8baada86cf77913bc50731082b102f61ad6260626b43db"
+    }
+  ]
+}

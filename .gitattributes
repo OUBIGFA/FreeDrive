@@ -15,6 +15,13 @@
 *.xml text eol=lf
 *.yaml text eol=lf
 *.yml text eol=lf
+*.rs text eol=lf
+*.toml text eol=lf
+*.lock text eol=lf
+*.py text eol=lf
+*.ps1 text eol=lf
+*.svg text eol=lf
+*.txt text eol=lf
 
 # Shell scripts should use LF
 *.sh text eol=lf
@@ -34,7 +41,8 @@
 *.jpeg -text
 *.gif -text
 *.ico -text
-*.svg -text
+*.icns -text
+*.bmp -text
 *.woff -text
 *.woff2 -text
 *.ttf -text

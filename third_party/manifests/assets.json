@@ -1,0 +1,125 @@
+{
+  "binaries": [
+    {
+      "path": "public/favicon.ico",
+      "reason": "Unmodified NetMount migration baseline asset; not a FreeDrive brand asset",
+      "source": "https://github.com/VirtualHotBar/NetMount/blob/e3c78455ced4d773495eea104766a7e83814ec50/public/favicon.ico",
+      "downloadUrl": "https://raw.githubusercontent.com/VirtualHotBar/NetMount/e3c78455ced4d773495eea104766a7e83814ec50/public/favicon.ico",
+      "versionOrRevision": "e3c78455ced4d773495eea104766a7e83814ec50",
+      "license": "AGPL-3.0-only",
+      "licenseFile": "LICENSE",
+      "bytes": 432254,
+      "sha256": "a9d2b1fc5713f3e1f92a1e23a71c51484128436e6df639f992c40dd7c346b8f3"
+    },
+    {
+      "path": "public/img/framework/rclone.png",
+      "reason": "Unmodified NetMount migration baseline asset; not a FreeDrive brand asset",
+      "source": "https://github.com/VirtualHotBar/NetMount/blob/e3c78455ced4d773495eea104766a7e83814ec50/public/img/framework/rclone.png",
+      "downloadUrl": "https://raw.githubusercontent.com/VirtualHotBar/NetMount/e3c78455ced4d773495eea104766a7e83814ec50/public/img/framework/rclone.png",
+      "versionOrRevision": "e3c78455ced4d773495eea104766a7e83814ec50",
+      "license": "MIT",
+      "licenseFile": "third_party/licenses/Rclone-MIT.txt",
+      "bytes": 59880,
+      "sha256": "58fe1d6d58c1207ab60cb728514b91296622a894c917906ee52c9aee3bfdcb37"
+    },
+    {
+      "path": "src-tauri/img/icons/icon.icns",
+      "reason": "Unmodified NetMount migration baseline asset; not a FreeDrive brand asset",
+      "source": "https://github.com/VirtualHotBar/NetMount/blob/e3c78455ced4d773495eea104766a7e83814ec50/src-tauri/img/icons/icon.icns",
+      "downloadUrl": "https://raw.githubusercontent.com/VirtualHotBar/NetMount/e3c78455ced4d773495eea104766a7e83814ec50/src-tauri/img/icons/icon.icns",
+      "versionOrRevision": "e3c78455ced4d773495eea104766a7e83814ec50",
+      "license": "AGPL-3.0-only",
+      "licenseFile": "LICENSE",
+      "bytes": 56234,
+      "sha256": "1d2f413da2ec800319b8d2e9f31e127ba5b5b888b0b5a943082e7fb878da2da2"
+    },
+    {
+      "path": "src-tauri/img/icons/icon.ico",
+      "reason": "Unmodified NetMount migration baseline asset; not a FreeDrive brand asset",
+      "source": "https://github.com/VirtualHotBar/NetMount/blob/e3c78455ced4d773495eea104766a7e83814ec50/src-tauri/img/icons/icon.ico",
+      "downloadUrl": "https://raw.githubusercontent.com/VirtualHotBar/NetMount/e3c78455ced4d773495eea104766a7e83814ec50/src-tauri/img/icons/icon.ico",
+      "versionOrRevision": "e3c78455ced4d773495eea104766a7e83814ec50",
+      "license": "AGPL-3.0-only",
+      "licenseFile": "LICENSE",
+      "bytes": 432254,
+      "sha256": "a9d2b1fc5713f3e1f92a1e23a71c51484128436e6df639f992c40dd7c346b8f3"
+    },
+    {
+      "path": "src-tauri/img/icons/icon.png",
+      "reason": "Unmodified NetMount migration baseline asset; not a FreeDrive brand asset",
+      "source": "https://github.com/VirtualHotBar/NetMount/blob/e3c78455ced4d773495eea104766a7e83814ec50/src-tauri/img/icons/icon.png",
+      "downloadUrl": "https://raw.githubusercontent.com/VirtualHotBar/NetMount/e3c78455ced4d773495eea104766a7e83814ec50/src-tauri/img/icons/icon.png",
+      "versionOrRevision": "e3c78455ced4d773495eea104766a7e83814ec50",
+      "license": "AGPL-3.0-only",
+      "licenseFile": "LICENSE",
+      "bytes": 35564,
+      "sha256": "d9e1704057b7a98ea95bdf322e74e6834e81c30019c6469a2738261a42e751cb"
+    },
+    {
+      "path": "src-tauri/img/nsis/header.bmp",
+      "reason": "Unmodified NetMount migration baseline asset; not a FreeDrive brand asset",
+      "source": "https://github.com/VirtualHotBar/NetMount/blob/e3c78455ced4d773495eea104766a7e83814ec50/src-tauri/img/nsis/header.bmp",
+      "downloadUrl": "https://raw.githubusercontent.com/VirtualHotBar/NetMount/e3c78455ced4d773495eea104766a7e83814ec50/src-tauri/img/nsis/header.bmp",
+      "versionOrRevision": "e3c78455ced4d773495eea104766a7e83814ec50",
+      "license": "AGPL-3.0-only",
+      "licenseFile": "LICENSE",
+      "bytes": 264974,
+      "sha256": "75a0af7574716a9484d698baddfc205def77513026f5cd69da1de7fb540196b5"
+    },
+    {
+      "path": "src-tauri/img/nsis/sidebar.bmp",
+      "reason": "Unmodified NetMount migration baseline asset; not a FreeDrive brand asset",
+      "source": "https://github.com/VirtualHotBar/NetMount/blob/e3c78455ced4d773495eea104766a7e83814ec50/src-tauri/img/nsis/sidebar.bmp",
+      "downloadUrl": "https://raw.githubusercontent.com/VirtualHotBar/NetMount/e3c78455ced4d773495eea104766a7e83814ec50/src-tauri/img/nsis/sidebar.bmp",
+      "versionOrRevision": "e3c78455ced4d773495eea104766a7e83814ec50",
+      "license": "AGPL-3.0-only",
+      "licenseFile": "LICENSE",
+      "bytes": 2720694,
+      "sha256": "31e6201e4f57b5583a0c46c842ffd2ecacf31cedd6a41de2bb8aa2bfaf67cdf2"
+    },
+    {
+      "path": "src-tauri/img/wix/banner.png",
+      "reason": "Unmodified NetMount migration baseline asset; not a FreeDrive brand asset",
+      "source": "https://github.com/VirtualHotBar/NetMount/blob/e3c78455ced4d773495eea104766a7e83814ec50/src-tauri/img/wix/banner.png",
+      "downloadUrl": "https://raw.githubusercontent.com/VirtualHotBar/NetMount/e3c78455ced4d773495eea104766a7e83814ec50/src-tauri/img/wix/banner.png",
+      "versionOrRevision": "e3c78455ced4d773495eea104766a7e83814ec50",
+      "license": "AGPL-3.0-only",
+      "licenseFile": "LICENSE",
+      "bytes": 10410,
+      "sha256": "6b4d0c0b5275f35163d65fad83ab20d592e0d284e9258e215ed3eef55ad82c42"
+    },
+    {
+      "path": "src-tauri/img/wix/dialog.png",
+      "reason": "Unmodified NetMount migration baseline asset; not a FreeDrive brand asset",
+      "source": "https://github.com/VirtualHotBar/NetMount/blob/e3c78455ced4d773495eea104766a7e83814ec50/src-tauri/img/wix/dialog.png",
+      "downloadUrl": "https://raw.githubusercontent.com/VirtualHotBar/NetMount/e3c78455ced4d773495eea104766a7e83814ec50/src-tauri/img/wix/dialog.png",
+      "versionOrRevision": "e3c78455ced4d773495eea104766a7e83814ec50",
+      "license": "AGPL-3.0-only",
+      "licenseFile": "LICENSE",
+      "bytes": 195127,
+      "sha256": "4f7b355670bfdfe7300c3ec718fd5c02b8c594504aed69c6b4fa253537f06fa4"
+    },
+    {
+      "path": "src/assets/font/HarmonyOS_Sans_Bold.ttf",
+      "reason": "Unmodified NetMount migration baseline asset; not a FreeDrive brand asset",
+      "source": "https://github.com/VirtualHotBar/NetMount/blob/e3c78455ced4d773495eea104766a7e83814ec50/src/assets/font/HarmonyOS_Sans_Bold.ttf",
+      "downloadUrl": "https://raw.githubusercontent.com/VirtualHotBar/NetMount/e3c78455ced4d773495eea104766a7e83814ec50/src/assets/font/HarmonyOS_Sans_Bold.ttf",
+      "versionOrRevision": "e3c78455ced4d773495eea104766a7e83814ec50",
+      "license": "LicenseRef-HarmonyOS-Sans",
+      "licenseFile": "third_party/licenses/HarmonyOS-Sans.txt",
+      "bytes": 145860,
+      "sha256": "7f973862c42353c9cc372dc2ae891d12c9ea5fe2a01b449adaf1eade9b469b47"
+    },
+    {
+      "path": "src/assets/font/HarmonyOS_Sans_Regular.ttf",
+      "reason": "Unmodified NetMount migration baseline asset; not a FreeDrive brand asset",
+      "source": "https://github.com/VirtualHotBar/NetMount/blob/e3c78455ced4d773495eea104766a7e83814ec50/src/assets/font/HarmonyOS_Sans_Regular.ttf",
+      "downloadUrl": "https://raw.githubusercontent.com/VirtualHotBar/NetMount/e3c78455ced4d773495eea104766a7e83814ec50/src/assets/font/HarmonyOS_Sans_Regular.ttf",
+      "versionOrRevision": "e3c78455ced4d773495eea104766a7e83814ec50",
+      "license": "LicenseRef-HarmonyOS-Sans",
+      "licenseFile": "third_party/licenses/HarmonyOS-Sans.txt",
+      "bytes": 146616,
+      "sha256": "4f00c7e80329238d0b6fc58e5c829c4086432ba9fa1a8c5ca3da9a0442ce0452"
+    }
+  ]
+}

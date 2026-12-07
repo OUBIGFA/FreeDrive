@@ -1,0 +1,23 @@
+name: Repository hygiene
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  repository:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check staged repository and source records
+        run: python scripts/check_repository.py
+      - name: Exercise repository boundaries with real Git indexes
+        run: python -m unittest discover -s tests -p test_repository.py
