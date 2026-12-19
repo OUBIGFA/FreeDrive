@@ -1,0 +1,37 @@
+[package]
+name = "freedrive"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.93"
+license = "AGPL-3.0-only"
+authors = ["FreeDrive contributors", "VirtualHotBar and NetMount contributors"]
+description = "FreeDrive native storage and mount manager"
+repository = "https://github.com/OUBIGFA/FreeDrive"
+default-run = "freedrive"
+
+[dependencies]
+anyhow = "1"
+chrono = { version = "0.4", features = ["serde"] }
+cpui = "=0.4.0"
+cpui-render = "=0.4.0"
+directories = "6"
+fs2 = "0.4"
+rand = "0.9"
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "native-tls"] }
+resvg = { version = "0.45", default-features = false }
+rusqlite = { version = "0.38", features = ["bundled", "backup"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+shell-words = "1"
+tempfile = "3"
+tray-icon = "0.21"
+webbrowser = "1"
+zip = { version = "2.4.2", default-features = false, features = ["deflate"] }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59", features = ["Win32_Foundation", "Win32_Security", "Win32_System_JobObjects", "Win32_System_Threading", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging", "Win32_UI_Input_KeyboardAndMouse", "Win32_System_Power"] }
+winreg = "0.55"
+
+[build-dependencies]
+winresource = "0.1"

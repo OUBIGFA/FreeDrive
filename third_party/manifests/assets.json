@@ -1,125 +1,139 @@
 {
   "binaries": [
     {
-      "path": "public/favicon.ico",
-      "reason": "Unmodified NetMount migration baseline asset; not a FreeDrive brand asset",
-      "source": "https://github.com/VirtualHotBar/NetMount/blob/e3c78455ced4d773495eea104766a7e83814ec50/public/favicon.ico",
-      "downloadUrl": "https://raw.githubusercontent.com/VirtualHotBar/NetMount/e3c78455ced4d773495eea104766a7e83814ec50/public/favicon.ico",
-      "versionOrRevision": "e3c78455ced4d773495eea104766a7e83814ec50",
-      "license": "AGPL-3.0-only",
-      "licenseFile": "LICENSE",
-      "bytes": 432254,
-      "sha256": "a9d2b1fc5713f3e1f92a1e23a71c51484128436e6df639f992c40dd7c346b8f3"
+      "path": "assets/brand/app.icns",
+      "bytes": 548422,
+      "sha256": "df3c9d510018089fe9f8863eb86b367440e7a04c010dde88a5833785c7a43d6f",
+      "reason": "FreeDrive product artwork or reproducibly generated icon",
+      "source": "assets/brand/logo.png; supplied by the project maintainer",
+      "license": "LicenseRef-FreeDrive-Brand",
+      "licenseFile": "assets/brand/NOTICE.txt"
     },
     {
-      "path": "public/img/framework/rclone.png",
-      "reason": "Unmodified NetMount migration baseline asset; not a FreeDrive brand asset",
-      "source": "https://github.com/VirtualHotBar/NetMount/blob/e3c78455ced4d773495eea104766a7e83814ec50/public/img/framework/rclone.png",
-      "downloadUrl": "https://raw.githubusercontent.com/VirtualHotBar/NetMount/e3c78455ced4d773495eea104766a7e83814ec50/public/img/framework/rclone.png",
-      "versionOrRevision": "e3c78455ced4d773495eea104766a7e83814ec50",
-      "license": "MIT",
-      "licenseFile": "third_party/licenses/Rclone-MIT.txt",
-      "bytes": 59880,
-      "sha256": "58fe1d6d58c1207ab60cb728514b91296622a894c917906ee52c9aee3bfdcb37"
+      "path": "assets/brand/app.ico",
+      "bytes": 93615,
+      "sha256": "86adc8b39555ea599194e9303e7e75ef0560c9e6641598c53d3bb28f2b0193a7",
+      "reason": "FreeDrive product artwork or reproducibly generated icon",
+      "source": "assets/brand/logo.png; supplied by the project maintainer",
+      "license": "LicenseRef-FreeDrive-Brand",
+      "licenseFile": "assets/brand/NOTICE.txt"
     },
     {
-      "path": "src-tauri/img/icons/icon.icns",
-      "reason": "Unmodified NetMount migration baseline asset; not a FreeDrive brand asset",
-      "source": "https://github.com/VirtualHotBar/NetMount/blob/e3c78455ced4d773495eea104766a7e83814ec50/src-tauri/img/icons/icon.icns",
-      "downloadUrl": "https://raw.githubusercontent.com/VirtualHotBar/NetMount/e3c78455ced4d773495eea104766a7e83814ec50/src-tauri/img/icons/icon.icns",
-      "versionOrRevision": "e3c78455ced4d773495eea104766a7e83814ec50",
-      "license": "AGPL-3.0-only",
-      "licenseFile": "LICENSE",
-      "bytes": 56234,
-      "sha256": "1d2f413da2ec800319b8d2e9f31e127ba5b5b888b0b5a943082e7fb878da2da2"
+      "path": "assets/brand/icon-1024.png",
+      "bytes": 226050,
+      "sha256": "a525ae77a77fb8a35a52024a18318257357808fe095ae11504ea85a7000893d0",
+      "reason": "FreeDrive product artwork or reproducibly generated icon",
+      "source": "assets/brand/logo.png; supplied by the project maintainer",
+      "license": "LicenseRef-FreeDrive-Brand",
+      "licenseFile": "assets/brand/NOTICE.txt"
     },
     {
-      "path": "src-tauri/img/icons/icon.ico",
-      "reason": "Unmodified NetMount migration baseline asset; not a FreeDrive brand asset",
-      "source": "https://github.com/VirtualHotBar/NetMount/blob/e3c78455ced4d773495eea104766a7e83814ec50/src-tauri/img/icons/icon.ico",
-      "downloadUrl": "https://raw.githubusercontent.com/VirtualHotBar/NetMount/e3c78455ced4d773495eea104766a7e83814ec50/src-tauri/img/icons/icon.ico",
-      "versionOrRevision": "e3c78455ced4d773495eea104766a7e83814ec50",
-      "license": "AGPL-3.0-only",
-      "licenseFile": "LICENSE",
-      "bytes": 432254,
-      "sha256": "a9d2b1fc5713f3e1f92a1e23a71c51484128436e6df639f992c40dd7c346b8f3"
+      "path": "assets/brand/icon-128.png",
+      "bytes": 17228,
+      "sha256": "aef55ebc347f1c9c67abc988edcaf8e48531248e3a015363eec0aa58f71c5c84",
+      "reason": "FreeDrive product artwork or reproducibly generated icon",
+      "source": "assets/brand/logo.png; supplied by the project maintainer",
+      "license": "LicenseRef-FreeDrive-Brand",
+      "licenseFile": "assets/brand/NOTICE.txt"
     },
     {
-      "path": "src-tauri/img/icons/icon.png",
-      "reason": "Unmodified NetMount migration baseline asset; not a FreeDrive brand asset",
-      "source": "https://github.com/VirtualHotBar/NetMount/blob/e3c78455ced4d773495eea104766a7e83814ec50/src-tauri/img/icons/icon.png",
-      "downloadUrl": "https://raw.githubusercontent.com/VirtualHotBar/NetMount/e3c78455ced4d773495eea104766a7e83814ec50/src-tauri/img/icons/icon.png",
-      "versionOrRevision": "e3c78455ced4d773495eea104766a7e83814ec50",
-      "license": "AGPL-3.0-only",
-      "licenseFile": "LICENSE",
-      "bytes": 35564,
-      "sha256": "d9e1704057b7a98ea95bdf322e74e6834e81c30019c6469a2738261a42e751cb"
+      "path": "assets/brand/icon-16.png",
+      "bytes": 834,
+      "sha256": "f0b8b1f9bce28a05f51778744f9299b7f94ff962de8bf58163593a5280b7c00f",
+      "reason": "FreeDrive product artwork or reproducibly generated icon",
+      "source": "assets/brand/logo.png; supplied by the project maintainer",
+      "license": "LicenseRef-FreeDrive-Brand",
+      "licenseFile": "assets/brand/NOTICE.txt"
     },
     {
-      "path": "src-tauri/img/nsis/header.bmp",
-      "reason": "Unmodified NetMount migration baseline asset; not a FreeDrive brand asset",
-      "source": "https://github.com/VirtualHotBar/NetMount/blob/e3c78455ced4d773495eea104766a7e83814ec50/src-tauri/img/nsis/header.bmp",
-      "downloadUrl": "https://raw.githubusercontent.com/VirtualHotBar/NetMount/e3c78455ced4d773495eea104766a7e83814ec50/src-tauri/img/nsis/header.bmp",
-      "versionOrRevision": "e3c78455ced4d773495eea104766a7e83814ec50",
-      "license": "AGPL-3.0-only",
-      "licenseFile": "LICENSE",
-      "bytes": 264974,
-      "sha256": "75a0af7574716a9484d698baddfc205def77513026f5cd69da1de7fb540196b5"
+      "path": "assets/brand/icon-20.png",
+      "bytes": 1143,
+      "sha256": "f39044d329e91151ab62a92010dfb466a1e39ecd5a72a07678711c625d7123cb",
+      "reason": "FreeDrive product artwork or reproducibly generated icon",
+      "source": "assets/brand/logo.png; supplied by the project maintainer",
+      "license": "LicenseRef-FreeDrive-Brand",
+      "licenseFile": "assets/brand/NOTICE.txt"
     },
     {
-      "path": "src-tauri/img/nsis/sidebar.bmp",
-      "reason": "Unmodified NetMount migration baseline asset; not a FreeDrive brand asset",
-      "source": "https://github.com/VirtualHotBar/NetMount/blob/e3c78455ced4d773495eea104766a7e83814ec50/src-tauri/img/nsis/sidebar.bmp",
-      "downloadUrl": "https://raw.githubusercontent.com/VirtualHotBar/NetMount/e3c78455ced4d773495eea104766a7e83814ec50/src-tauri/img/nsis/sidebar.bmp",
-      "versionOrRevision": "e3c78455ced4d773495eea104766a7e83814ec50",
-      "license": "AGPL-3.0-only",
-      "licenseFile": "LICENSE",
-      "bytes": 2720694,
-      "sha256": "31e6201e4f57b5583a0c46c842ffd2ecacf31cedd6a41de2bb8aa2bfaf67cdf2"
+      "path": "assets/brand/icon-24.png",
+      "bytes": 1498,
+      "sha256": "bfd01e1dbdf754379b8459a4a1990bc580bd7f25a0c021d47268fcafb2527881",
+      "reason": "FreeDrive product artwork or reproducibly generated icon",
+      "source": "assets/brand/logo.png; supplied by the project maintainer",
+      "license": "LicenseRef-FreeDrive-Brand",
+      "licenseFile": "assets/brand/NOTICE.txt"
     },
     {
-      "path": "src-tauri/img/wix/banner.png",
-      "reason": "Unmodified NetMount migration baseline asset; not a FreeDrive brand asset",
-      "source": "https://github.com/VirtualHotBar/NetMount/blob/e3c78455ced4d773495eea104766a7e83814ec50/src-tauri/img/wix/banner.png",
-      "downloadUrl": "https://raw.githubusercontent.com/VirtualHotBar/NetMount/e3c78455ced4d773495eea104766a7e83814ec50/src-tauri/img/wix/banner.png",
-      "versionOrRevision": "e3c78455ced4d773495eea104766a7e83814ec50",
-      "license": "AGPL-3.0-only",
-      "licenseFile": "LICENSE",
-      "bytes": 10410,
-      "sha256": "6b4d0c0b5275f35163d65fad83ab20d592e0d284e9258e215ed3eef55ad82c42"
+      "path": "assets/brand/icon-256.png",
+      "bytes": 43068,
+      "sha256": "d118de0bdb72bc19534191c05b3480814b80e440c3df8cd8007be6217fbb6aff",
+      "reason": "FreeDrive product artwork or reproducibly generated icon",
+      "source": "assets/brand/logo.png; supplied by the project maintainer",
+      "license": "LicenseRef-FreeDrive-Brand",
+      "licenseFile": "assets/brand/NOTICE.txt"
     },
     {
-      "path": "src-tauri/img/wix/dialog.png",
-      "reason": "Unmodified NetMount migration baseline asset; not a FreeDrive brand asset",
-      "source": "https://github.com/VirtualHotBar/NetMount/blob/e3c78455ced4d773495eea104766a7e83814ec50/src-tauri/img/wix/dialog.png",
-      "downloadUrl": "https://raw.githubusercontent.com/VirtualHotBar/NetMount/e3c78455ced4d773495eea104766a7e83814ec50/src-tauri/img/wix/dialog.png",
-      "versionOrRevision": "e3c78455ced4d773495eea104766a7e83814ec50",
-      "license": "AGPL-3.0-only",
-      "licenseFile": "LICENSE",
-      "bytes": 195127,
-      "sha256": "4f7b355670bfdfe7300c3ec718fd5c02b8c594504aed69c6b4fa253537f06fa4"
+      "path": "assets/brand/icon-32.png",
+      "bytes": 2302,
+      "sha256": "ea51f44a9a67d8263dd9589b3a7ec7d97d5c9fa3b6bbb02d4b6cf3bca93686eb",
+      "reason": "FreeDrive product artwork or reproducibly generated icon",
+      "source": "assets/brand/logo.png; supplied by the project maintainer",
+      "license": "LicenseRef-FreeDrive-Brand",
+      "licenseFile": "assets/brand/NOTICE.txt"
     },
     {
-      "path": "src/assets/font/HarmonyOS_Sans_Bold.ttf",
-      "reason": "Unmodified NetMount migration baseline asset; not a FreeDrive brand asset",
-      "source": "https://github.com/VirtualHotBar/NetMount/blob/e3c78455ced4d773495eea104766a7e83814ec50/src/assets/font/HarmonyOS_Sans_Bold.ttf",
-      "downloadUrl": "https://raw.githubusercontent.com/VirtualHotBar/NetMount/e3c78455ced4d773495eea104766a7e83814ec50/src/assets/font/HarmonyOS_Sans_Bold.ttf",
-      "versionOrRevision": "e3c78455ced4d773495eea104766a7e83814ec50",
-      "license": "LicenseRef-HarmonyOS-Sans",
-      "licenseFile": "third_party/licenses/HarmonyOS-Sans.txt",
-      "bytes": 145860,
-      "sha256": "7f973862c42353c9cc372dc2ae891d12c9ea5fe2a01b449adaf1eade9b469b47"
+      "path": "assets/brand/icon-40.png",
+      "bytes": 3212,
+      "sha256": "3f808e97b792fe4dad17e285229d0776e21fb203b4bfcac3b2337c3768613eed",
+      "reason": "FreeDrive product artwork or reproducibly generated icon",
+      "source": "assets/brand/logo.png; supplied by the project maintainer",
+      "license": "LicenseRef-FreeDrive-Brand",
+      "licenseFile": "assets/brand/NOTICE.txt"
     },
     {
-      "path": "src/assets/font/HarmonyOS_Sans_Regular.ttf",
-      "reason": "Unmodified NetMount migration baseline asset; not a FreeDrive brand asset",
-      "source": "https://github.com/VirtualHotBar/NetMount/blob/e3c78455ced4d773495eea104766a7e83814ec50/src/assets/font/HarmonyOS_Sans_Regular.ttf",
-      "downloadUrl": "https://raw.githubusercontent.com/VirtualHotBar/NetMount/e3c78455ced4d773495eea104766a7e83814ec50/src/assets/font/HarmonyOS_Sans_Regular.ttf",
-      "versionOrRevision": "e3c78455ced4d773495eea104766a7e83814ec50",
-      "license": "LicenseRef-HarmonyOS-Sans",
-      "licenseFile": "third_party/licenses/HarmonyOS-Sans.txt",
-      "bytes": 146616,
-      "sha256": "4f00c7e80329238d0b6fc58e5c829c4086432ba9fa1a8c5ca3da9a0442ce0452"
+      "path": "assets/brand/icon-48.png",
+      "bytes": 4209,
+      "sha256": "545e6838da1496b0ac8955935869a6fbf952873dc0e3f72506372f81adac9a1c",
+      "reason": "FreeDrive product artwork or reproducibly generated icon",
+      "source": "assets/brand/logo.png; supplied by the project maintainer",
+      "license": "LicenseRef-FreeDrive-Brand",
+      "licenseFile": "assets/brand/NOTICE.txt"
+    },
+    {
+      "path": "assets/brand/icon-512.png",
+      "bytes": 96725,
+      "sha256": "1a48b09c367ef2158f1112c56786827c688caa92d74c6413de231694a497cc54",
+      "reason": "FreeDrive product artwork or reproducibly generated icon",
+      "source": "assets/brand/logo.png; supplied by the project maintainer",
+      "license": "LicenseRef-FreeDrive-Brand",
+      "licenseFile": "assets/brand/NOTICE.txt"
+    },
+    {
+      "path": "assets/brand/icon-64.png",
+      "bytes": 6375,
+      "sha256": "7cf17e5f79c62493aae92ed3f19fca794f9d1ab06074ae24482e7df4d7f3c924",
+      "reason": "FreeDrive product artwork or reproducibly generated icon",
+      "source": "assets/brand/logo.png; supplied by the project maintainer",
+      "license": "LicenseRef-FreeDrive-Brand",
+      "licenseFile": "assets/brand/NOTICE.txt"
+    },
+    {
+      "path": "assets/brand/icon-96.png",
+      "bytes": 11503,
+      "sha256": "1d89f05fc7efc98bd82301b0c4a83a3747cf6b7c955b47951cbf50ec49360f5c",
+      "reason": "FreeDrive product artwork or reproducibly generated icon",
+      "source": "assets/brand/logo.png; supplied by the project maintainer",
+      "license": "LicenseRef-FreeDrive-Brand",
+      "licenseFile": "assets/brand/NOTICE.txt"
+    },
+    {
+      "path": "assets/brand/logo.png",
+      "bytes": 38834,
+      "sha256": "fc37ea0a5613db5103c9d04f696aaf928b09bbd4aa76e26ba2fc2952da980360",
+      "reason": "FreeDrive product artwork or reproducibly generated icon",
+      "source": "assets/brand/logo.png; supplied by the project maintainer",
+      "license": "LicenseRef-FreeDrive-Brand",
+      "licenseFile": "assets/brand/NOTICE.txt"
     }
   ]
 }

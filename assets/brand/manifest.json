@@ -1,0 +1,85 @@
+{
+  "source": "logo.png",
+  "sourcePixels": [
+    310,
+    310
+  ],
+  "resampling": "Lanczos, aspect ratio preserved; sizes above source resolution are upscaled",
+  "files": [
+    {
+      "path": "app.icns",
+      "bytes": 548422,
+      "sha256": "df3c9d510018089fe9f8863eb86b367440e7a04c010dde88a5833785c7a43d6f"
+    },
+    {
+      "path": "app.ico",
+      "bytes": 93615,
+      "sha256": "86adc8b39555ea599194e9303e7e75ef0560c9e6641598c53d3bb28f2b0193a7"
+    },
+    {
+      "path": "icon-1024.png",
+      "bytes": 226050,
+      "sha256": "a525ae77a77fb8a35a52024a18318257357808fe095ae11504ea85a7000893d0"
+    },
+    {
+      "path": "icon-128.png",
+      "bytes": 17228,
+      "sha256": "aef55ebc347f1c9c67abc988edcaf8e48531248e3a015363eec0aa58f71c5c84"
+    },
+    {
+      "path": "icon-16.png",
+      "bytes": 834,
+      "sha256": "f0b8b1f9bce28a05f51778744f9299b7f94ff962de8bf58163593a5280b7c00f"
+    },
+    {
+      "path": "icon-20.png",
+      "bytes": 1143,
+      "sha256": "f39044d329e91151ab62a92010dfb466a1e39ecd5a72a07678711c625d7123cb"
+    },
+    {
+      "path": "icon-24.png",
+      "bytes": 1498,
+      "sha256": "bfd01e1dbdf754379b8459a4a1990bc580bd7f25a0c021d47268fcafb2527881"
+    },
+    {
+      "path": "icon-256.png",
+      "bytes": 43068,
+      "sha256": "d118de0bdb72bc19534191c05b3480814b80e440c3df8cd8007be6217fbb6aff"
+    },
+    {
+      "path": "icon-32.png",
+      "bytes": 2302,
+      "sha256": "ea51f44a9a67d8263dd9589b3a7ec7d97d5c9fa3b6bbb02d4b6cf3bca93686eb"
+    },
+    {
+      "path": "icon-40.png",
+      "bytes": 3212,
+      "sha256": "3f808e97b792fe4dad17e285229d0776e21fb203b4bfcac3b2337c3768613eed"
+    },
+    {
+      "path": "icon-48.png",
+      "bytes": 4209,
+      "sha256": "545e6838da1496b0ac8955935869a6fbf952873dc0e3f72506372f81adac9a1c"
+    },
+    {
+      "path": "icon-512.png",
+      "bytes": 96725,
+      "sha256": "1a48b09c367ef2158f1112c56786827c688caa92d74c6413de231694a497cc54"
+    },
+    {
+      "path": "icon-64.png",
+      "bytes": 6375,
+      "sha256": "7cf17e5f79c62493aae92ed3f19fca794f9d1ab06074ae24482e7df4d7f3c924"
+    },
+    {
+      "path": "icon-96.png",
+      "bytes": 11503,
+      "sha256": "1d89f05fc7efc98bd82301b0c4a83a3747cf6b7c955b47951cbf50ec49360f5c"
+    },
+    {
+      "path": "logo.png",
+      "bytes": 38834,
+      "sha256": "fc37ea0a5613db5103c9d04f696aaf928b09bbd4aa76e26ba2fc2952da980360"
+    }
+  ]
+}

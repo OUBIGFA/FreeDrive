@@ -1,0 +1,31 @@
+{
+  "samplePaths": [
+    {
+      "path": "third_party/cpui/src/platform/linux/file_dialog/tests.rs",
+      "bytes": 5015,
+      "sha256": "84b7bf9a5651d5d1bc4303a6a70366e5b7696f38b4443a84266ebe6adb287914",
+      "reason": "Unmodified upstream example paths, not local machine configuration",
+      "prefixSha256": [
+        "c8ba34e38ab8ad8bc76d7fa8c9a6220f9a4201b0a99f8cfa887d25c4e57505e8"
+      ]
+    },
+    {
+      "path": "third_party/cpui/src/ui/text.rs",
+      "bytes": 17340,
+      "sha256": "21dba9bd9d3108fc161c41970f0a474e829fabe537eb2d8a7ad1bee5e904b817",
+      "reason": "Unmodified upstream example paths, not local machine configuration",
+      "prefixSha256": [
+        "73de225f29dce8dcabd664cb3c25892f80840f279de7a9135a504bdecf37ea2c"
+      ]
+    },
+    {
+      "path": "third_party/cpui/src/ui/widget.rs",
+      "bytes": 38937,
+      "sha256": "351c4bb13c0b3b332951a91a7507cb82a15f39d897995ce481b20ab16a85d7a6",
+      "reason": "Unmodified upstream example paths, not local machine configuration",
+      "prefixSha256": [
+        "46631d4c8dce60dfb6a85696724e9c8963808886efc5e61d7b56249cb89e52cd"
+      ]
+    }
+  ]
+}

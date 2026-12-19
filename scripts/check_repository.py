@@ -7,6 +7,8 @@ from pathlib import Path, PurePosixPath
 import posixpath
 import re
 import subprocess
+import os
+import tempfile
 from urllib.parse import unquote, urlsplit
 
 
@@ -107,6 +109,7 @@ def inspect(root):
     ignored_exceptions = records(exceptions, 'ignoredFiles')
     symlinks = records(exceptions, 'symlinks')
     binaries = records(assets, 'binaries')
+    sample_paths = records(exceptions, 'samplePaths')
     seen = {}
     for path, (mode, _) in entries.items():
         parts = PurePosixPath(path).parts
@@ -149,8 +152,13 @@ def inspect(root):
             continue
         if SECRET.search(text):
             fail(path, 'credential pattern (content redacted)')
-        if MACHINE.search(text):
-            fail(path, 'machine path (content redacted)')
+        matches = list(MACHINE.finditer(text))
+        if matches:
+            sample = sample_paths.get(path, {})
+            allowed = sample.get('prefixSha256', [])
+            if (sample.get('sha256') != hashlib.sha256(data).hexdigest()
+                    or any(hashlib.sha256(match[0].encode()).hexdigest() not in allowed for match in matches)):
+                fail(path, 'machine path (content redacted)')
         if path.endswith('.md'):
             # Examples inside code fences are not navigable documentation links.
             prose = re.sub(r'(?ms)^\s*(`{3,}|~{3,}).*?^\s*\1[^\n]*$', '', text)
@@ -221,9 +229,26 @@ def inspect(root):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=Path.cwd())
+    parser.add_argument('--worktree', action='store_true', help='Inspect current files through a temporary index without changing staging')
     args = parser.parse_args()
     try:
-        findings = inspect(args.root.resolve())
+        root = args.root.resolve()
+        if args.worktree:
+            # A disposable index keeps user staging intact while binding every check to one tree.
+            with tempfile.TemporaryDirectory() as directory:
+                previous = os.environ.get('GIT_INDEX_FILE')
+                os.environ['GIT_INDEX_FILE'] = str(Path(directory) / 'index')
+                try:
+                    subprocess.run(['git','-C',str(root),'read-tree','HEAD'],check=True,capture_output=True)
+                    subprocess.run(['git','-C',str(root),'add','-A'],check=True,capture_output=True)
+                    findings = inspect(root)
+                finally:
+                    if previous is None:
+                        os.environ.pop('GIT_INDEX_FILE',None)
+                    else:
+                        os.environ['GIT_INDEX_FILE'] = previous
+        else:
+            findings = inspect(root)
     except (OSError, RuntimeError, ValueError, TypeError, KeyError) as error:
         print(f'FAIL: {error}')
         return 1

@@ -1,13 +1,12 @@
 {
   "recordedAt": "2026-12-07",
-  "scope": "source repository initialization, not application release approval",
+  "scope": "FreeDrive native migration and local test build; no public release authorization",
   "components": [
     {
       "name": "NetMount",
-      "purpose": "Complete source and test migration baseline",
+      "purpose": "Protocol and configuration compatibility baseline, rewritten in native Rust",
       "consumer": [
-        "src/",
-        "src-tauri/"
+        "native/"
       ],
       "sourceUrl": "https://github.com/VirtualHotBar/NetMount",
       "versionOrRevision": "e3c78455ced4d773495eea104766a7e83814ec50",
@@ -18,18 +17,21 @@
       ],
       "copyrightAndAttribution": "VirtualHotBar and NetMount contributors",
       "relationship": "derived source, original history retained",
-      "patches": "Repository hygiene, source records and FreeDrive project documentation; see git diff from baseline",
+      "patches": "CPUI migration, Rust application services and FreeDrive branding; see Git history from the recorded baseline",
       "sourceAvailability": "The full retained Git history is available in this repository",
       "verification": "git merge-base --is-ancestor e3c78455ced4d773495eea104766a7e83814ec50 HEAD"
     },
     {
       "name": "CPUI",
-      "purpose": "Selected native Rust desktop UI route; not integrated yet",
-      "consumer": [],
+      "purpose": "Native CPU-rendered interface",
+      "consumer": [
+        "native/",
+        "third_party/cpui/"
+      ],
       "sourceUrl": "https://github.com/DEEIX-AI/cpui",
-      "downloadUrl": "https://github.com/DEEIX-AI/cpui/releases/tag/v0.1.4",
-      "version": "0.1.4",
-      "versionOrRevision": "ab9f1504a087748611b6c0405467c4d383aa3cce",
+      "downloadUrl": "https://github.com/DEEIX-AI/cpui/releases/tag/v0.4.0",
+      "version": "0.4.0",
+      "versionOrRevision": "e8edd7a956eecd9c3a9337678973c05d7eb5bd41",
       "spdxLicenseId": "Apache-2.0",
       "licenseFiles": [
         "third_party/licenses/CPUI-Apache-2.0.txt",
@@ -37,52 +39,36 @@
         "third_party/licenses/CPUI-TRADEMARKS.md"
       ],
       "copyrightAndAttribution": "Copyright 2026 Chenyme and DEEIX AI; renderer derived from Winc; retain NOTICE",
-      "relationship": "planned dependency",
-      "patches": [],
-      "verification": "Pin exact dependency and regenerate the lockfile when integration begins"
-    },
-    {
-      "name": "HarmonyOS Sans",
-      "purpose": "Unmodified fonts in the inherited UI",
-      "consumer": [
-        "src/index.css"
+      "relationship": "pinned dependency with vendored library patch",
+      "patches": [
+        "third_party/cpui/PATCHES.md"
       ],
-      "sourceUrl": "https://github.com/openharmony/global_system_resources",
-      "licenseSourceUrl": "https://github.com/openharmony/global_system_resources/blob/c97a915509a875bd29b820e6edcc8a67f9556ddb/LICENSE_Fonts",
-      "versionOrRevision": "e3c78455ced4d773495eea104766a7e83814ec50",
-      "spdxLicenseId": "LicenseRef-HarmonyOS-Sans",
-      "licenseFiles": [
-        "third_party/licenses/HarmonyOS-Sans.txt"
-      ],
-      "copyrightAndAttribution": "Copyright 2021 Huawei Device Co., Ltd.; retain license and prominent usage notice; no font modification or standalone redistribution",
-      "relationship": "bundled upstream source asset",
-      "patches": [],
-      "verification": "Exact assets in assets.json; release UI notice remains pending"
+      "verification": "Cargo.lock pins 0.4.0; source and patch are tracked"
     },
     {
       "name": "Rclone",
       "purpose": "Inherited storage and mount sidecar",
       "consumer": [
-        "src-tauri/build.rs",
-        "src/utils/rclone/"
+        "native/src/service.rs",
+        "assets/components/integrity.json"
       ],
       "sourceUrl": "https://github.com/rclone/rclone",
-      "downloadUrl": "https://downloads.rclone.org/v1.76.0/",
-      "versionOrRevision": "v1.76.0",
+      "downloadUrl": "https://downloads.rclone.org/v1.76.1/",
+      "versionOrRevision": "v1.76.1",
       "spdxLicenseId": "MIT",
       "licenseFiles": [
         "third_party/licenses/Rclone-MIT.txt"
       ],
-      "relationship": "external executable, not downloaded or redistributed in this initialization",
+      "relationship": "external component; Rclone and OpenList are verified and copied into the local test bundle; WinFsp remains a separately installed prerequisite",
       "patches": [],
-      "verification": "src-tauri/sidecar-integrity.json contains inherited per-target archive and executable SHA-256 values"
+      "verification": "assets/components/integrity.json records upstream archive and binary SHA-256; actual Windows binaries verified"
     },
     {
       "name": "OpenList",
       "purpose": "Inherited storage service sidecar",
       "consumer": [
-        "src-tauri/build.rs",
-        "src/utils/openlist/"
+        "native/src/service.rs",
+        "assets/components/integrity.json"
       ],
       "sourceUrl": "https://github.com/OpenListTeam/OpenList",
       "downloadUrl": "https://github.com/OpenListTeam/OpenList/releases/tag/v4.1.10",
@@ -91,15 +77,16 @@
       "licenseFiles": [
         "third_party/licenses/OpenList-AGPL-3.0.txt"
       ],
-      "relationship": "external executable, not downloaded or redistributed in this initialization",
+      "relationship": "external component; Rclone and OpenList are verified and copied into the local test bundle; WinFsp remains a separately installed prerequisite",
       "patches": [],
-      "verification": "src-tauri/sidecar-integrity.json contains inherited per-target archive and executable SHA-256 values"
+      "verification": "assets/components/integrity.json records upstream archive and binary SHA-256; actual Windows binaries verified"
     },
     {
       "name": "WinFsp",
       "purpose": "Inherited Windows mount prerequisite",
       "consumer": [
-        "src-tauri/build.rs"
+        "native/src/service.rs",
+        "assets/components/integrity.json"
       ],
       "sourceUrl": "https://github.com/winfsp/winfsp",
       "downloadUrl": "https://github.com/winfsp/winfsp/releases/download/v2.1/winfsp-2.1.25156.msi",
@@ -108,27 +95,68 @@
       "licenseFiles": [
         "third_party/licenses/WinFsp-License.txt"
       ],
-      "relationship": "external installer, not downloaded or redistributed in this initialization",
+      "relationship": "external component; Rclone and OpenList are verified and copied into the local test bundle; WinFsp remains a separately installed prerequisite",
       "patches": [],
-      "verification": "Review the additional exception in License.txt and actual distribution terms before including the installer"
+      "verification": "assets/components/integrity.json records upstream archive and binary SHA-256; actual Windows binaries verified"
     },
     {
-      "name": "OpenList logo",
-      "purpose": "Inherited framework selection icon",
+      "name": "Solar Linear",
+      "purpose": "All native interface icons, including widget internals",
+      "sourceUrl": "https://github.com/saoudi-h/solar-icons",
+      "versionOrRevision": "ab241e1bf578dcfe45b0197aee59bd9a08b5fe68",
       "consumer": [
-        "public/img/framework/openlist.svg"
+        "assets/solar-linear/",
+        "native/src/icons.rs"
       ],
-      "sourceUrl": "https://github.com/VirtualHotBar/NetMount/blob/e3c78455ced4d773495eea104766a7e83814ec50/public/img/framework/openlist.svg",
-      "versionOrRevision": "e3c78455ced4d773495eea104766a7e83814ec50",
-      "spdxLicenseId": "AGPL-3.0-only",
+      "spdxLicenseId": "CC-BY-4.0 AND MIT",
       "licenseFiles": [
-        "third_party/licenses/OpenList-AGPL-3.0.txt"
+        "third_party/licenses/Solar-MIT.txt",
+        "third_party/licenses/Solar-CC-BY-4.0.txt"
       ],
-      "patches": [
-        "Losslessly decompressed upstream Brotli bytes into UTF-8 SVG; XML parsed successfully"
+      "copyrightAndAttribution": "Solar icon artwork by 480 Design; Solar Icons code by Hakim Saoudi; attribution in the About page",
+      "patches": "Original Linear SVG geometry retained; runtime color follows the theme"
+    },
+    {
+      "name": "FreeDrive brand",
+      "purpose": "Product artwork",
+      "consumer": [
+        "assets/brand/"
       ],
-      "upstreamBytes": 856,
-      "upstreamSha256": "5bb10a7d7eb08e45ba1a85c99af4cd43203c142931df4ac24bbc10423efac4bd"
+      "sourceUrl": "assets/brand/logo.png",
+      "versionOrRevision": "fc37ea0a5613db5103c9d04f696aaf928b09bbd4aa76e26ba2fc2952da980360",
+      "spdxLicenseId": "LicenseRef-FreeDrive-Brand",
+      "licenseFiles": [
+        "assets/brand/NOTICE.txt"
+      ],
+      "patches": "Proportional size generation only"
+    },
+    {
+      "name": "AccessKit license supplements",
+      "purpose": "License texts missing from published crate archives",
+      "sourceUrl": "https://github.com/AccessKit/accesskit/tree/6d0a5fef47a2b4a4395b8689eb6db9d35874f7f8",
+      "versionOrRevision": "6d0a5fef47a2b4a4395b8689eb6db9d35874f7f8",
+      "spdxLicenseId": "Apache-2.0 OR MIT",
+      "licenseFiles": [
+        "third_party/licenses/AccessKit-Apache-2.0.txt",
+        "third_party/licenses/AccessKit-MIT.txt",
+        "third_party/licenses/AccessKit-Chromium.txt"
+      ]
+    },
+    {
+      "name": "Inno Setup Chinese translations",
+      "purpose": "Windows installer Simplified and Traditional Chinese messages (English uses Inno Setup Default.isl)",
+      "sourceUrl": "https://github.com/jrsoftware/issrc",
+      "versionOrRevision": "120f38ddd48097cedb6752f0f8137b2786ac74c1",
+      "consumer": [
+        "scripts/installer/FreeDrive.iss",
+        "assets/installer/languages/"
+      ],
+      "spdxLicenseId": "LicenseRef-Inno-Setup",
+      "licenseFiles": [
+        "third_party/licenses/Inno-Setup.txt"
+      ],
+      "copyrightAndAttribution": "Copyright (C) 1997-2026 Jordan Russell; Portions Copyright (C) 2000-2026 Martijn Laan; Chinese translations contributed via jrsoftware/issrc",
+      "patches": "none"
     }
   ],
   "files": [
@@ -136,6 +164,31 @@
       "path": "LICENSE",
       "bytes": 34523,
       "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+    },
+    {
+      "path": "assets/components/integrity.json",
+      "bytes": 2870,
+      "sha256": "163d426b9a60e626490f8b32d0dfc4af6210ab0ed43d0e8ebe4fb08138c8df0c"
+    },
+    {
+      "path": "assets/brand/NOTICE.txt",
+      "bytes": 435,
+      "sha256": "0b0c5bfc9c96e9e1fe9f7fc44e76dfbcaafe1ec9c6abd9c5e544054b0a21acdd"
+    },
+    {
+      "path": "third_party/licenses/AccessKit-Apache-2.0.txt",
+      "bytes": 9723,
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "path": "third_party/licenses/AccessKit-Chromium.txt",
+      "bytes": 1559,
+      "sha256": "845022e0c1db1abb41a6ba4cd3c4b674ec290f3359d9d3c78ae558d4c0ed9308"
+    },
+    {
+      "path": "third_party/licenses/AccessKit-MIT.txt",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
     },
     {
       "path": "third_party/licenses/CPUI-Apache-2.0.txt",
@@ -158,6 +211,11 @@
       "sha256": "16dec5061d77a322351a226d201edc8aa9edd058697c6c3def0b20388e09bbd5"
     },
     {
+      "path": "third_party/licenses/Inno-Setup.txt",
+      "bytes": 1490,
+      "sha256": "3df23505b7ec00dc007a1e1e9ba32ee3895e7ce90043bcd1ac1b9b47155921a7"
+    },
+    {
       "path": "third_party/licenses/OpenList-AGPL-3.0.txt",
       "bytes": 34523,
       "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
@@ -168,19 +226,309 @@
       "sha256": "9266eae9c6a441de0f6847f19ac8f09b280d55612b079eca03b3d49b822c1a71"
     },
     {
+      "path": "third_party/licenses/Solar-CC-BY-4.0.txt",
+      "bytes": 684,
+      "sha256": "dec10664bfe1a9718a4b65dd15ef880b6b32e0d4f29d5ae061ba954de8bc1aa9"
+    },
+    {
+      "path": "third_party/licenses/Solar-MIT.txt",
+      "bytes": 1322,
+      "sha256": "79ca906d7d543e10e4630cddb239c3765678fa18d624a33b99b65bf19e51741a"
+    },
+    {
       "path": "third_party/licenses/WinFsp-License.txt",
       "bytes": 36658,
       "sha256": "68ae2fa9d8e6110ebdc9a236beecf118e279f8a26530daf09c9e682c231f7879"
     },
     {
-      "path": "src-tauri/sidecar-integrity.json",
-      "bytes": 2870,
-      "sha256": "1d3092f994eeaaa8b862f0e6aa77206d696e743cea9f1c6a6d5d68e8eb9bf76c"
+      "path": "assets/solar-linear/add-folder.svg",
+      "bytes": 929,
+      "sha256": "35b22215b94e068bd6f1bf0298b9cd3959c3d02b0129cee20cd7d7ca336b6077"
     },
     {
-      "path": "public/img/framework/openlist.svg",
-      "bytes": 1759,
-      "sha256": "fe09f04c24101c9b4b8baada86cf77913bc50731082b102f61ad6260626b43db"
+      "path": "assets/solar-linear/add.svg",
+      "bytes": 280,
+      "sha256": "11c9e5fa88700d293a04b58e42c3f7925acc1f55db1c4ad007a5951cbb727bae"
+    },
+    {
+      "path": "assets/solar-linear/align-left.svg",
+      "bytes": 1207,
+      "sha256": "66df4dc9ade79e992280fad5b0a1118d044ccf7001f3dfa685b58f69983901d7"
+    },
+    {
+      "path": "assets/solar-linear/align-right.svg",
+      "bytes": 1210,
+      "sha256": "0f5574e8f43b22e5d89e5ec932e07637a0cc6e113239de25ad34342d6530e832"
+    },
+    {
+      "path": "assets/solar-linear/alt-arrow-down.svg",
+      "bytes": 212,
+      "sha256": "eab60f152580c4984bb13af4fa272f5140de787b56aaed2bc4e4d910b73b56b9"
+    },
+    {
+      "path": "assets/solar-linear/alt-arrow-left.svg",
+      "bytes": 213,
+      "sha256": "2bdbbbc289c2b3d16b2c6e78f7f463c622cf9662e39c32951c4a3cbc25fef599"
+    },
+    {
+      "path": "assets/solar-linear/alt-arrow-right.svg",
+      "bytes": 212,
+      "sha256": "096225275617dbbb4acea4a56abd4f5cafd7ebc662d9969c2934737bcadc13d2"
+    },
+    {
+      "path": "assets/solar-linear/alt-arrow-up.svg",
+      "bytes": 213,
+      "sha256": "300d6b84eb59f6ebf318908ecffb7f58c8825bb380c1855509790e6a6c1d69e1"
+    },
+    {
+      "path": "assets/solar-linear/arrow-down.svg",
+      "bytes": 225,
+      "sha256": "5173babb0acbbc892544058842f9bc986ee4b26da11cbe2f0f62d69cdd3bb926"
+    },
+    {
+      "path": "assets/solar-linear/arrow-up.svg",
+      "bytes": 224,
+      "sha256": "01d0492986b1814942668df578c4d3bc2d06ea3abb037b5158c4a94bb9c3d9b6"
+    },
+    {
+      "path": "assets/solar-linear/branching-paths-down.svg",
+      "bytes": 910,
+      "sha256": "179ac31cb0ca96d0cd7d5fd1166dc25ea37780972b7719f9008e64445f36276b"
+    },
+    {
+      "path": "assets/solar-linear/calendar.svg",
+      "bytes": 1420,
+      "sha256": "04440bbc235b20327c9746640f18bc806f3d73260f3c784e847f61e4bec068c3"
+    },
+    {
+      "path": "assets/solar-linear/check-circle.svg",
+      "bytes": 315,
+      "sha256": "3cc6709c933299f2e1f7199a991cc35d3f64514b94b3927e8a9fdf2f8f643932"
+    },
+    {
+      "path": "assets/solar-linear/check.svg",
+      "bytes": 212,
+      "sha256": "32b02cb4851327f2dade75d3b571f8fa45f4e6475c4ddd39acbb5cb5f7ebdee8"
+    },
+    {
+      "path": "assets/solar-linear/clock-circle.svg",
+      "bytes": 305,
+      "sha256": "43e51935d1867de0e1da89dafb88d8f1d1593bb654939c594a742d531ae69fb3"
+    },
+    {
+      "path": "assets/solar-linear/close-circle.svg",
+      "bytes": 331,
+      "sha256": "1a2795caa47f8efb1b1c33c6dbfe35c20ae282c2d6f322e9f2a9a6871a5f8756"
+    },
+    {
+      "path": "assets/solar-linear/close.svg",
+      "bytes": 274,
+      "sha256": "03bbb66553e3b8830fe8abf8b0849266b48b38dcdbe069235b8af7a761c97e91"
+    },
+    {
+      "path": "assets/solar-linear/cloud-storage.svg",
+      "bytes": 1174,
+      "sha256": "535e03ae19dfccf3d8112cfba7d911c0094884b7d71fab134de17ddfdf67e415"
+    },
+    {
+      "path": "assets/solar-linear/code-square.svg",
+      "bytes": 931,
+      "sha256": "6828bed4f25e60e6a4742d78b4908d069dea03a07486121be9f0cef7214e4d61"
+    },
+    {
+      "path": "assets/solar-linear/copy.svg",
+      "bytes": 640,
+      "sha256": "5e1b934af53b0655de3bcce9df923c0d2faf468e12a9e111ab82124d069e2029"
+    },
+    {
+      "path": "assets/solar-linear/danger-triangle.svg",
+      "bytes": 647,
+      "sha256": "b8e1581a7c1611086cf9343d92bbb549e8c5e1c2215f2201682b225d6ee5b330"
+    },
+    {
+      "path": "assets/solar-linear/database.svg",
+      "bytes": 697,
+      "sha256": "58859b67b7d3f1d246279e1648852e091686ff157e055bbccf483e0adaf9ea84"
+    },
+    {
+      "path": "assets/solar-linear/diskette.svg",
+      "bytes": 936,
+      "sha256": "83e29b88eeac1b9b583b76b1a81b099d3153b34c349246e5df7f7576af24487f"
+    },
+    {
+      "path": "assets/solar-linear/download.svg",
+      "bytes": 647,
+      "sha256": "1dbe5173dca628e7f7780658593b1911479003a08c9abf04be2fc89425eb4776"
+    },
+    {
+      "path": "assets/solar-linear/eye-closed.svg",
+      "bytes": 460,
+      "sha256": "7bf49fcdb202b00d7660e16d66c0aa3a872a68996631876d66df23282e981b76"
+    },
+    {
+      "path": "assets/solar-linear/eye.svg",
+      "bytes": 656,
+      "sha256": "0ed865eb264b99b637cfed719e8370f649916e9797624dcf8d12d354231dcb11"
+    },
+    {
+      "path": "assets/solar-linear/file.svg",
+      "bytes": 813,
+      "sha256": "567717ab17685aeedaa6fa609f1bd40e3bc29fd301b0b57dd8b9a88628ac82cb"
+    },
+    {
+      "path": "assets/solar-linear/folder.svg",
+      "bytes": 905,
+      "sha256": "cdc5caad5186f76ab5e15ec2006a58cd03412705354d843af0be8be7fd08efbf"
+    },
+    {
+      "path": "assets/solar-linear/gallery.svg",
+      "bytes": 800,
+      "sha256": "7198f587e975cb49c248addbd597ccb929c55be2bb764e3decdfd062ef4cb209"
+    },
+    {
+      "path": "assets/solar-linear/home.svg",
+      "bytes": 685,
+      "sha256": "efd55fcc492882166883010e970bb6df81ba3d3dbce941ab6eb8db106ab2a55c"
+    },
+    {
+      "path": "assets/solar-linear/info-circle.svg",
+      "bytes": 379,
+      "sha256": "57acd8e8a15528ce6fc2e654fa61daa4ef8069222eb063926e2d4a1417978742"
+    },
+    {
+      "path": "assets/solar-linear/letter.svg",
+      "bytes": 625,
+      "sha256": "3d5ab8903a6b35418f47feea472b019a51b670b7c7ae00f97a15f03a96a27c09"
+    },
+    {
+      "path": "assets/solar-linear/link.svg",
+      "bytes": 631,
+      "sha256": "5de39d8160598b1436ebf9e058b633dcb0ed3c6bb351710452a3eeb3c85d90af"
+    },
+    {
+      "path": "assets/solar-linear/list.svg",
+      "bytes": 340,
+      "sha256": "d4f600c547bbcf7f7749738143053b403661741b8be6a618271e4be6111a2286"
+    },
+    {
+      "path": "assets/solar-linear/lock.svg",
+      "bytes": 573,
+      "sha256": "6031fb69f9b9e863496d20140a70304e40f95442ede85abff6a2d466485b08c7"
+    },
+    {
+      "path": "assets/solar-linear/logout-2.svg",
+      "bytes": 652,
+      "sha256": "893d6747de2954ce18d8fc4a2d8774ca30aeaf5b78948d5c11de98dedaa79cb3"
+    },
+    {
+      "path": "assets/solar-linear/minimalistic-magnifier.svg",
+      "bytes": 280,
+      "sha256": "d3c0d9f2c22469771c9a75205c9258065c8e08b66a77738ab5fe22c6335d95c9"
+    },
+    {
+      "path": "assets/solar-linear/minus.svg",
+      "bytes": 184,
+      "sha256": "a3fa941c535a5c454a6a34bf623010d3520f35ddeae97a5524a5d8840247730d"
+    },
+    {
+      "path": "assets/solar-linear/moon.svg",
+      "bytes": 462,
+      "sha256": "08c220da970c2b8c941b7fdd50b93b2b65246406ef2b679eb76ea0f28ba76141"
+    },
+    {
+      "path": "assets/solar-linear/pause.svg",
+      "bytes": 775,
+      "sha256": "4623dd6deab797527156aa6291c0794da0187a4a6a8878921062c27a72ef8b25"
+    },
+    {
+      "path": "assets/solar-linear/pen.svg",
+      "bytes": 953,
+      "sha256": "414a2e39b117f582551bd6bd071c6095381e2fd96ac9db7576116a5363d02016"
+    },
+    {
+      "path": "assets/solar-linear/play.svg",
+      "bytes": 349,
+      "sha256": "ea00bf6d0c72f3f3a5174bed4c6131dd03a59cd7f7234d574cb5af1100cfff57"
+    },
+    {
+      "path": "assets/solar-linear/refresh.svg",
+      "bytes": 563,
+      "sha256": "5b0946f5b72102459fb7001f3f8458833cb2192294443e29ef36dd3c14cddcce"
+    },
+    {
+      "path": "assets/solar-linear/server.svg",
+      "bytes": 1084,
+      "sha256": "5833a41db194e5b5af6b48439330f6973fbc4f70cb0682e9abf7209ca70e4973"
+    },
+    {
+      "path": "assets/solar-linear/settings.svg",
+      "bytes": 2481,
+      "sha256": "0e7d0c4749d07973aad4fe9ea26683feda555bcfe6ac7fdd152e87be0733b748"
+    },
+    {
+      "path": "assets/solar-linear/share.svg",
+      "bytes": 919,
+      "sha256": "5d3323c4d3499720518c92a5172943f49621b120bc8f11b9d04728e8303d14d2"
+    },
+    {
+      "path": "assets/solar-linear/sort-vertical.svg",
+      "bytes": 360,
+      "sha256": "7f68f83133e298aceb6a609043c5fe8ea056f764ea2d611c5b789b2eed619747"
+    },
+    {
+      "path": "assets/solar-linear/square-top-down.svg",
+      "bytes": 492,
+      "sha256": "b60ddd0f86c524300d9e5f69f258a1c213ed36ffe6e3d644b72b519794afc873"
+    },
+    {
+      "path": "assets/solar-linear/ssd-square.svg",
+      "bytes": 1107,
+      "sha256": "4518370b26b0017418c3829cbc3b5adf082e723a061670bbf0489b53d64e63e6"
+    },
+    {
+      "path": "assets/solar-linear/star.svg",
+      "bytes": 1271,
+      "sha256": "ac86aa010d7090575ae0d3e4d1fbb4523fcffbe08c11e1687de035ad24e31b05"
+    },
+    {
+      "path": "assets/solar-linear/stop.svg",
+      "bytes": 430,
+      "sha256": "dab8f69626d594d6d9ecd3cde7f57bfe50805c1ea6297499be83fa5385a893f2"
+    },
+    {
+      "path": "assets/solar-linear/sun.svg",
+      "bytes": 916,
+      "sha256": "decda6455390557893f198d9842fc411c61ab7b0ce82b3e197e6279ad6843373"
+    },
+    {
+      "path": "assets/solar-linear/transfer-horizontal.svg",
+      "bytes": 327,
+      "sha256": "209263764737d3950406396301f6dc5a063a5130621955947611e45ba6fda943"
+    },
+    {
+      "path": "assets/solar-linear/trash-bin-trash.svg",
+      "bytes": 1291,
+      "sha256": "ab6a7233ce7fd913929bcdd6c4d241177fe0a1a341eedecc23297cf4b2a2c5d1"
+    },
+    {
+      "path": "assets/solar-linear/undo-left.svg",
+      "bytes": 442,
+      "sha256": "2aa4493e7c64ff32993665b13539a4641b19c0cf4c15453b3672950f42d4d94a"
+    },
+    {
+      "path": "assets/solar-linear/upload.svg",
+      "bytes": 644,
+      "sha256": "120f49199ca51e5d2d971aa2330919379702d08336d2ad1f79544100a810daa8"
+    },
+    {
+      "path": "assets/installer/languages/ChineseSimplified.isl",
+      "bytes": 21099,
+      "sha256": "bf0751fa176569c6faa2f6e17ed2734617bef325d5cc06eae030fdd0258ee778"
+    },
+    {
+      "path": "assets/installer/languages/ChineseTraditional.isl",
+      "bytes": 21340,
+      "sha256": "4d00bc8a041a2da458532a2082a4294a5132729a555574d4e1cfffd5f1590a26"
     }
   ]
 }

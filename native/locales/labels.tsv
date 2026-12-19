@@ -1,0 +1,329 @@
+存储	Storage	儲存
+文件	Files	檔案
+挂载	Mounts	掛載
+传输	Transfers	傳輸
+任务	Tasks	任務
+设置	Settings	設定
+关于	About	關於
+添加存储	Add storage	新增儲存
+添加挂载	Add mount	新增掛載
+添加任务	Add task	新增任務
+搜索存储	Search storage	搜尋儲存
+搜索存储类型	Search storage types	搜尋儲存類型
+刷新	Refresh	重新整理
+刷新缓存	Refresh cache	重新整理快取
+名称	Name	名稱
+类型	Type	類型
+状态	Status	狀態
+已配置	Configured	已設定
+打开	Open	開啟
+编辑	Edit	編輯
+删除	Delete	刪除
+尚未添加存储	No storage added	尚未新增儲存
+没有匹配的存储	No matching storage	沒有符合的儲存
+选择一个存储以浏览文件	Select storage to browse files	選擇儲存以瀏覽檔案
+上一级	Parent folder	上一層
+路径	Path	路徑
+上传	Upload	上傳
+下载	Download	下載
+新建文件夹	New folder	新增資料夾
+复制	Copy	複製
+移动	Move	移動
+重命名	Rename	重新命名
+大小	Size	大小
+修改时间	Modified	修改時間
+此目录为空	This folder is empty	此資料夾為空
+挂载位置	Mount location	掛載位置
+已挂载	Mounted	已掛載
+未挂载	Not mounted	未掛載
+卸载	Unmount	卸載
+尚未添加挂载	No mounts added	尚未新增掛載
+挂载需要 WinFsp	WinFsp is required for mounting	掛載需要 WinFsp
+打开 WinFsp 下载页	Get WinFsp	開啟 WinFsp 下載頁
+挂载上传队列	Mount upload queue	掛載上傳佇列
+速度	Speed	速度
+已传输	Transferred	已傳輸
+传输完成	Completed transfers	傳輸完成
+传输中	Transferring	傳輸中
+暂无传输任务	No transfer jobs	暫無傳輸任務
+运行中	Running	執行中
+已完成	Completed	已完成
+失败	Failed	失敗
+停止	Stop	停止
+立即上传	Upload now	立即上傳
+操作	Operation	操作
+计划	Schedule	排程
+结果	Result	結果
+等待运行	Waiting	等待執行
+运行	Run	執行
+尚未添加任务	No tasks added	尚未新增任務
+已停用	Disabled	已停用
+保存设置	Save settings	儲存設定
+外观与启动	Appearance and startup	外觀與啟動
+主题	Theme	主題
+跟随系统	System	跟隨系統
+浅色	Light	淺色
+深色	Dark	深色
+语言	Language	語言
+简体中文	Simplified Chinese	簡體中文
+繁体中文	Traditional Chinese	繁體中文
+启动时隐藏窗口	Start with window hidden	啟動時隱藏視窗
+关闭窗口后保留托盘	Keep running in tray when window closes	關閉視窗後保留系統匣
+自动恢复意外停止的组件	Recover stopped components automatically	自動恢復意外停止的元件
+开机启动	Start at sign-in	登入時啟動
+关闭	Off	關閉
+登录时启动	At sign-in	登入時啟動
+任务计划程序	Task Scheduler	工作排程器
+数据与目录	Data and folders	資料與目錄
+打开数据目录	Open data folder	開啟資料目錄
+导入 NetMount 数据	Import NetMount data	匯入 NetMount 資料
+导出数据	Export data	匯出資料
+恢复备份	Restore backup	還原備份
+导入 AList/OpenList 存储	Import AList/OpenList storage	匯入 AList/OpenList 儲存
+缓存目录	Cache folder	快取目錄
+日志目录	Log folder	記錄目錄
+传输临时目录	Transfer temporary folder	傳輸暫存目錄
+使用默认目录	Use default folder	使用預設目錄
+锁定	Lock	鎖定
+设置或更改密码	Set or change password	設定或變更密碼
+从休眠恢复后锁定	Lock after resume	從休眠恢復後鎖定
+空闲锁定（分钟，0 为关闭）	Idle lock (minutes, 0 disables)	閒置鎖定（分鐘，0 為關閉）
+网络代理	Network proxy	網路代理
+不使用代理	No proxy	不使用代理
+主机	Host	主機
+用户名	Username	使用者名稱
+密码	Password	密碼
+组件	Components	元件
+已停止	Stopped	已停止
+重启组件	Restart components	重新啟動元件
+查看日志	View logs	檢視記錄
+导出诊断	Export diagnostics	匯出診斷
+打开 OpenList	Open OpenList	開啟 OpenList
+组件高级设置	Advanced component settings	元件進階設定
+项目主页	Project home	專案首頁
+查看版本	View releases	檢視版本
+图标来源	Icon source	圖示來源
+FreeDrive 基于 NetMount 开发	FreeDrive is based on NetMount	FreeDrive 基於 NetMount 開發
+原作者：VirtualHotBar 与 NetMount 贡献者	Original authors: VirtualHotBar and NetMount contributors	原作者：VirtualHotBar 與 NetMount 貢獻者
+界面：CPUI 0.4.0 · Apache-2.0	UI: CPUI 0.4.0 · Apache-2.0	介面：CPUI 0.4.0 · Apache-2.0
+Solar Linear 图标：480 Design · CC BY 4.0	Solar Linear icons: 480 Design · CC BY 4.0	Solar Linear 圖示：480 Design · CC BY 4.0
+Solar Icons 项目：Hakim Saoudi · MIT	Solar Icons project: Hakim Saoudi · MIT	Solar Icons 專案：Hakim Saoudi · MIT
+FreeDrive 与 OpenList：AGPL-3.0 · Rclone：MIT	FreeDrive and OpenList: AGPL-3.0 · Rclone: MIT	FreeDrive 與 OpenList：AGPL-3.0 · Rclone：MIT
+服务已连接	Services connected	服務已連線
+服务未连接	Services disconnected	服務未連線
+正在退出	Exiting	正在結束
+正在关闭挂载和后台组件	Closing mounts and background components	正在關閉掛載與背景元件
+输入密码以解锁	Enter password to unlock	輸入密碼以解鎖
+解锁	Unlock	解鎖
+密码不正确	Incorrect password	密碼不正確
+后台服务尚未启动	Background service is not ready	背景服務尚未啟動
+后台服务已停止	Background service has stopped	背景服務已停止
+已加入传输队列	Added to transfer queue	已加入傳輸佇列
+打开 FreeDrive	Open FreeDrive	開啟 FreeDrive
+退出	Quit	結束
+编辑存储	Edit storage	編輯儲存
+挂载设置	Mount settings	掛載設定
+任务设置	Task settings	任務設定
+复制文件	Copy files	複製檔案
+移动文件	Move files	移動檔案
+设置密码	Set password	設定密碼
+存储授权	Storage authorization	儲存授權
+确认操作	Confirm action	確認操作
+取消	Cancel	取消
+确认	Confirm	確認
+服务	Service	服務
+存储名称	Storage name	儲存名稱
+显示高级选项	Show advanced options	顯示進階選項
+编辑原始参数	Edit raw parameters	編輯原始參數
+正在读取存储类型	Loading storage types	正在讀取儲存類型
+没有匹配的存储类型	No matching storage types	沒有符合的儲存類型
+启用	Enable	啟用
+保存存储	Save storage	儲存設定
+存储参数必须是 JSON 对象	Storage parameters must be a JSON object	儲存參數必須是 JSON 物件
+盘符或空文件夹路径	Drive letter or empty folder path	磁碟代號或空資料夾路徑
+启动时自动挂载	Mount automatically at startup	啟動時自動掛載
+VFS 与挂载参数	VFS and mount parameters	VFS 與掛載參數
+保存挂载	Save mount	儲存掛載
+本地路径	Local path	本機路徑
+来源	Source	來源
+目标	Destination	目標
+目录以 / 结尾	End folder paths with /	資料夾路徑以 / 結尾
+执行计划	Run schedule	執行排程
+手动运行	Manual	手動執行
+启动时运行	At startup	啟動時執行
+执行一次	Run once	執行一次
+间隔执行	At intervals	間隔執行
+定时执行	At a scheduled time	定時執行
+间隔（秒）	Interval (seconds)	間隔（秒）
+间隔天数	Interval (days)	間隔天數
+启用任务	Enable task	啟用任務
+筛选规则（每行一条）	Filter rules (one per line)	篩選規則（每行一條）
+重新建立双向同步基线	Rebuild the bisync baseline	重新建立雙向同步基準
+保存任务	Save task	儲存任務
+创建	Create	建立
+请输入不含路径分隔符的名称	Enter a name without path separators	請輸入不含路徑分隔符號的名稱
+保存	Save	儲存
+目标存储	Destination storage	目標儲存
+目标文件夹	Destination folder	目標資料夾
+开始	Start	開始
+新密码（留空可取消密码）	New password (leave empty to remove)	新密碼（留空可取消密碼）
+再次输入	Confirm password	再次輸入
+保存密码	Save password	儲存密碼
+两次密码不一致	Passwords do not match	兩次密碼不一致
+密码至少需要 4 个字符	Use at least 4 characters	密碼至少需要 4 個字元
+附加启动参数	Additional startup arguments	附加啟動參數
+传输空闲超时（秒）	Transfer idle timeout (seconds)	傳輸閒置逾時（秒）
+连接超时（秒）	Connection timeout (seconds)	連線逾時（秒）
+保存后重启组件，当前传输和挂载会中断	Saving restarts components and interrupts transfers and mounts	儲存後重啟元件，目前傳輸與掛載會中斷
+保存并重启	Save and restart	儲存並重啟
+请完成存储授权	Complete storage authorization	請完成儲存授權
+继续	Continue	繼續
+单向同步	One-way sync	單向同步
+双向同步	Two-way sync	雙向同步
+启动时	At startup	啟動時
+手动	Manual	手動
+选择上传文件	Choose files to upload	選擇上傳檔案
+选择下载目录	Choose download folder	選擇下載目錄
+选择 NetMount 数据目录	Choose NetMount data folder	選擇 NetMount 資料目錄
+选择 FreeDrive 或 NetMount 备份	Choose a FreeDrive or NetMount backup	選擇 FreeDrive 或 NetMount 備份
+选择存储配置	Choose storage configuration	選擇儲存設定
+删除此任务配置？	Delete this task configuration?	刪除此任務設定？
+卸载并删除此挂载配置？	Unmount and delete this mount configuration?	卸載並刪除此掛載設定？
+此任务可能删除或覆盖目标文件，确认立即运行？	This task may delete or overwrite destination files. Run now?	此任務可能刪除或覆寫目標檔案，確認立即執行？
+此操作可能删除或覆盖文件，请核对来源、目标和计划	This operation may delete or overwrite files. Check the source, destination and schedule	此操作可能刪除或覆寫檔案，請核對來源、目標與排程
+重启会中断当前挂载和传输，继续？	Restarting interrupts current mounts and transfers. Continue?	重新啟動會中斷目前掛載與傳輸，繼續？
+从所选目录复制 NetMount 数据？当前 FreeDrive 配置会先备份，源数据保留	Copy NetMount data from this folder? Current FreeDrive data will be backed up; source data is kept	從所選目錄複製 NetMount 資料？目前 FreeDrive 設定會先備份，來源資料保留
+恢复此备份？当前配置会先备份，正在运行的传输将停止	Restore this backup? Current data will be backed up and active transfers will stop	還原此備份？目前設定會先備份，執行中的傳輸將停止
+导入所选文件中的存储？同名存储会跳过	Import storage from this file? Existing names will be skipped	匯入所選檔案中的儲存？同名儲存會略過
+选择云端目录	Choose remote folder	選擇雲端目錄
+返回	Back	返回
+输入新文件夹名称	Enter new folder name	輸入新資料夾名稱
+正在读取目录	Loading folder	正在讀取目錄
+当前目录下没有子文件夹	No subfolders in this folder	目前目錄下沒有子資料夾
+选择当前目录	Use this folder	選擇目前目錄
+常用存储快捷选择	Quick presets	常用儲存快捷選擇
+通用 WebDAV	Generic WebDAV	通用 WebDAV
+本地目录	Local folder	本機目錄
+例如：我的网盘	For example: My Drive	例如：我的雲端硬碟
+服务器地址 (URL) *	Server URL *	伺服器位址 (URL) *
+例如：https://dav.example.com/dav/	For example: https://dav.example.com/dav/	例如：https://dav.example.com/dav/
+通用 WebDAV（推荐）	Generic WebDAV (Recommended)	通用 WebDAV（推薦）
+服务商类型	Provider	服務商類型
+WebDAV 账号（公开访问可留空）	WebDAV username (optional for public access)	WebDAV 帳號（公開存取可留空）
+密码 / 应用专用密码	Password / App password	密碼 / 應用程式專用密碼
+未修改则保留原密码	Leave unchanged to keep current password	未修改則保留原密碼
+输入密码或应用专用密码	Enter password or app password	輸入密碼或應用程式專用密碼
+正在测试连接	Testing connection	正在測試連線
+测试连接	Test connection	測試連線
+请填写服务器地址 (URL)	Enter the server URL	請填寫伺服器位址 (URL)
+选择存储	Storage	選擇儲存
+挂载位置预设	Mount location preset	掛載位置預設
+桌面文件夹（推荐）	Desktop folder (Recommended)	桌面資料夾（推薦）
+自动分配盘符	Auto drive letter	自動分配磁碟代號
+指定盘符	Choose drive letter	指定磁碟代號
+自定义路径	Custom path	自訂路徑
+没有可用的空闲盘符	No free drive letters available	沒有可用的空閒磁碟代號
+输入或选择本地挂载路径	Enter or browse for a local mount path	輸入或選擇本機掛載路徑
+选择文件夹	Choose folder	選擇資料夾
+选择挂载目录	Choose mount folder	選擇掛載目錄
+卷标名称（可选）	Volume name (optional)	磁碟區名稱（可選）
+在“此电脑”中显示的名称	Name shown in This PC	在「本機」中顯示的名稱
+缓存策略预设	Cache preset	快取策略預設
+均衡推荐	Balanced (Recommended)	均衡推薦
+性能优先	Performance	效能優先
+省空间	Low disk	省空間
+兼容模式	Compatibility	相容模式
+只读挂载	Read-only	唯讀掛載
+模拟本地硬盘	Mount as local drive	模擬本機硬碟
+编辑原始 JSON	Edit raw JSON	編輯原始 JSON
+最大缓存（GB）	Max cache (GB)	最大快取（GB）
+回写延迟（秒）	Write-back delay (s)	回寫延遲（秒）
+目录缓存（秒）	Directory cache (s)	目錄快取（秒）
+顺序预读（MB）	Read-ahead (MB)	順序預讀（MB）
+保存并挂载	Save and mount	儲存並掛載
+保存并重新挂载	Save and remount	儲存並重新掛載
+仅保存	Save only	僅儲存
+任务名称	Task name	任務名稱
+例如：文档双向同步	For example: Documents two-way sync	例如：文件雙向同步
+同步或传输方式	Sync or transfer type	同步或傳輸方式
+本地文件夹	Local folder	本機資料夾
+目录一（通常选本地文件夹）	Folder 1 (usually local folder)	目錄一（通常選本機資料夾）
+点击右侧按钮选择本地文件夹	Click Choose folder on the right	點擊右側按鈕選擇本機資料夾
+根目录填 /，或点击浏览选择目录	Use / for root or click Browse	根目錄填 /，或點擊瀏覽選擇目錄
+文件路径或目录路径	File or folder path	檔案路徑或目錄路徑
+选择本地来源文件夹	Choose local source folder	選擇本機來源資料夾
+浏览目录	Browse	瀏覽目錄
+目录二（通常选 WebDAV 或云端存储）	Folder 2 (usually WebDAV or cloud storage)	目錄二（通常選 WebDAV 或雲端儲存）
+目标目录路径	Destination path	目標目錄路徑
+目标以 / 结尾时保留来源名称，否则使用填写的完整路径	End with / to keep the source name. Otherwise enter the full destination path	目標以 / 結尾時保留來源名稱，否則使用填寫的完整路徑
+存储不支持校验时，可能下载文件比对内容	Files may be downloaded to compare content if checksums are unavailable	儲存空間不支援校驗時，可能下載檔案比對內容
+仅按大小比对会漏掉大小不变的修改	Size alone misses changes that keep the same file size	僅按大小比對會漏掉大小不變的修改
+正在核对文件和删除数量	Checking files and deletions	正在核對檔案和刪除數量
+正在建立基线并同步	Building baseline and syncing	正在建立基準並同步
+查看失败原因	View error	查看失敗原因
+选择本地目标文件夹	Choose local destination folder	選擇本機目標資料夾
+冲突处理方式	Conflict handling	衝突處理方式
+保留双方文件（最安全，推荐）	Keep both copies (Safest, recommended)	保留雙方檔案（最安全，推薦）
+保留较新修改的文件	Keep newer file	保留較新修改的檔案
+以目录一为准	Prefer Folder 1	以目錄一為準
+以目录二为准	Prefer Folder 2	以目錄二為準
+变更比对方式	Change comparison	變更比對方式
+自动适配（推荐，兼容通用 WebDAV）	Auto (Recommended for generic WebDAV)	自動適配（推薦，相容通用 WebDAV）
+按大小与修改时间	Size and modified time	按大小與修改時間
+仅按文件大小	Size only	僅按檔案大小
+按大小与校验和	Size and checksum	按大小與校驗和
+自动跳过临时与系统文件（Thumbs.db / .DS_Store / *.tmp）	Skip temp and system files (Thumbs.db / .DS_Store / *.tmp)	自動略過暫存與系統檔案（Thumbs.db / .DS_Store / *.tmp）
+单次最大删除保护（%）	Max delete limit (%)	單次最大刪除保護（%）
+下次运行重建基线（首次运行会自动建立，平时无需勾选）	Rebuild baseline on next run (auto on first run)	下次執行重建基線（首次執行會自動建立，平時無需勾選）
+间隔自动运行	Run on interval	間隔自動執行
+每天定时运行	Run on daily schedule	每天定時執行
+软件启动时运行	Run at startup	軟體啟動時執行
+只运行一次	Run once	只執行一次
+每 5 分钟	Every 5 min	每 5 分鐘
+每 15 分钟	Every 15 min	每 15 分鐘
+每 30 分钟	Every 30 min	每 30 分鐘
+每小时	Hourly	每小時
+自定义间隔（秒）	Custom interval (seconds)	自訂間隔（秒）
+自定义筛选规则	Custom filter rules	自訂篩選規則
+筛选规则（每行一条，例如 - *.log）	Filter rules (one per line, e.g. - *.log)	篩選規則（每行一條，例如 - *.log）
+此操作可能删除或覆盖文件，请核对两端目录	This operation may delete or overwrite files. Check both folders	此操作可能刪除或覆寫檔案，請核對兩端目錄
+读写缓存 10GB · 回写 5 秒 · 适合日常办公与文档浏览	10 GB write cache · 5 s write-back · Good for daily files and browsing	讀寫快取 10GB · 回寫 5 秒 · 適合日常辦公與文件瀏覽
+完整缓存 20GB · 预读 128MB · 适合大文件与影音播放，占用更多本地空间	20 GB full cache · 128 MB read-ahead · Best for media and large files, uses more disk space	完整快取 20GB · 預讀 128MB · 適合大檔案與影音播放，佔用更多本機空間
+最小缓存 1GB · 仅缓存必要写入 · 适合系统盘空间紧张时	1 GB minimal cache · Caches required writes only · Best when disk space is tight	最小快取 1GB · 僅快取必要寫入 · 適合系統碟空間緊張時
+关闭本地缓存 · 不占磁盘空间 · 部分软件直接编辑文件可能受限	Local cache off · Uses no disk space · Direct editing in some apps may be limited	關閉本機快取 · 不佔磁碟空間 · 部分軟體直接編輯檔案可能受限
+添加 WebDAV	Add WebDAV	新增 WebDAV
+请先在“存储”页面添加网盘或 WebDAV	Add a cloud storage or WebDAV on the Storage page first	請先在「儲存」頁面新增雲端硬碟或 WebDAV
+缓存策略	Cache preset	快取策略
+清除已完成	Clear finished	清除已完成
+新建双向同步	New two-way sync	新增雙向同步
+重建基线	Rebuild baseline	重建基線
+重建基线会合并两个目录，可能覆盖同名文件。已核对两端文件并确认同步？	Rebuilding merges both folders and may overwrite files with matching names. Have you checked both folders and want to sync?	重建基線會合併兩個目錄，可能覆蓋同名檔案。已核對兩端檔案並確認同步？
+验证写入	Test write	驗證寫入
+上次结果	Last result	上次結果
+认证失败	Auth failed	驗證失敗
+改密码	Sign in	改密碼
+上次同步认证失败。请核对用户名，重新输入密码并保存，再回到任务验证写入权限	Sign-in failed during sync. Check the username, re-enter the password and save. Then test write access in Tasks	上次同步驗證失敗。請核對使用者名稱，重新輸入密碼並儲存，再回到任務驗證寫入權限
+验证中	Testing	驗證中
+强制同步	Force sync	強制同步
+已核对两端文件，跳过本次安全保护并继续双向同步？	Files checked on both sides; bypass this safety check and continue two-way sync?	已核對兩端檔案，略過本次安全保護並繼續雙向同步？
+留空则保留原密码	Leave blank to keep existing password	留空則保留原密碼
+按大小与修改时间比对	Compare by size and modtime	按大小與修改時間比對
+按大小与校验比对	Compare by size and checksum	按大小與校驗比對
+按文件大小比对（兼容通用 WebDAV）	Compare by size (generic WebDAV compatible)	按檔案大小比對（相容通用 WebDAV）
+选择网盘或存储预设	Choose a cloud drive or storage preset	選擇雲端硬碟或儲存預設
+搜索网盘或存储预设，例如：OneDrive、阿里云盘、百度网盘、WebDAV、S3	Search cloud drives or storage presets, e.g. OneDrive, Google Drive, WebDAV, S3	搜尋雲端硬碟或儲存預設，例如：OneDrive、阿里雲盤、百度網盤、WebDAV、S3
+搜索存储预设	Search storage presets	搜尋儲存預設
+全部服务	All services	全部服務
+服务来源	Service source	服務來源
+显示全部类型	Show all types	顯示全部類型
+重试	Retry	重試
+正在读取存储预设列表	Loading storage presets	正在讀取儲存預設清單
+提示：可先在系统中挂载 NFS，再选择“本地存储”指向该挂载目录	Tip: Mount NFS in your OS first, then add Local Storage pointing to that mount folder	提示：可先在系統中掛載 NFS，再選擇「本機儲存」指向該掛載目錄
+下一步	Next	下一步
+上一步	Back	上一步
+更换存储类型	Change type	更換儲存類型
+存储类型	Storage type	儲存類型
+OneDrive（OpenList）提示：选择区域（国际版选 global，世纪互联选 cn），填写 refresh_token 即可连接；保持“使用在线 API”开启时通常无需自建应用	OneDrive (OpenList): choose region (global or cn) and enter refresh_token; keep online API enabled to avoid creating your own app	OneDrive（OpenList）提示：選擇區域（國際版選 global，世紀互聯選 cn），填寫 refresh_token 即可連線；保持「使用線上 API」開啟時通常無需自建應用
+OneDrive（Rclone）提示：client_id 与 client_secret 可留空，点击“保存存储”后会引导完成微软账号网页授权	OneDrive (Rclone): leave client_id and client_secret blank, then click Save Storage to complete browser sign-in	OneDrive（Rclone）提示：client_id 與 client_secret 可留空，點擊「儲存儲存」後會引導完成微軟帳號網頁授權
+百度网盘提示：请填写完整的 refresh_token（不是 access_token），并确认回调地址配置正确	Baidu Netdisk: enter the full refresh_token (not access_token) and verify the callback URL	百度網盤提示：請填寫完整的 refresh_token（不是 access_token），並確認回呼網址設定正確
+WebDAV 提示：在服务器地址中带上子路径即可只挂载该目录，例如 https://server/dav/folder	WebDAV: include a subfolder in the server URL to mount only that path, e.g. https://server/dav/folder	WebDAV 提示：在伺服器位址中帶上子路徑即可只掛載該目錄，例如 https://server/dav/folder

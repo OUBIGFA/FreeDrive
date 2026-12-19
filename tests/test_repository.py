@@ -60,6 +60,31 @@ class RepositoryTests(unittest.TestCase):
     def test_clean_index(self):
         self.check()
 
+    def test_upstream_sample_path_exception_is_bound_to_exact_bytes(self):
+        prefix = '/' + 'home' + '/example/'
+        text = '/// ' + prefix + 'demo.txt\n'
+        path = 'third_party/demo/example.rs'
+        self.stage(path, text)
+        self.stage('references/repository-exceptions.json', json.dumps({
+            'samplePaths': [{
+                'path': path, 'reason': 'Exact upstream example',
+                'sha256': hashlib.sha256(text.encode()).hexdigest(),
+                'prefixSha256': [hashlib.sha256(prefix.encode()).hexdigest()],
+            }]
+        }))
+        self.check()
+        self.stage(path, text + '// changed\n')
+        self.check(1, 'machine path')
+
+    def test_worktree_check_preserves_staged_files(self):
+        self.git('-c', 'user.name=Test', '-c', 'user.email=test@example.invalid', 'commit', '-qm', 'fixture')
+        staged = self.git('ls-files', '--stage')
+        (self.root / 'new.txt').write_text('worktree data\n', encoding='utf-8')
+        result = subprocess.run([sys.executable, '-X', 'utf8', str(CHECKER), '--root', str(self.root), '--worktree'],
+                                capture_output=True, env=self.env, text=True, encoding='utf-8')
+        self.assertEqual(result.returncode, 0, result.stdout)
+        self.assertEqual(self.git('ls-files', '--stage'), staged)
+
     def test_empty_index(self):
         self.git('rm', '-r', '--cached', '.')
         self.check(1, 'empty index')
